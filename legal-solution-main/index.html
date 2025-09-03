@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INNOFABRIX</title>
+    
+    <!-- Tailwind and Daisy UI cdn -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.11.1/dist/full.min.css" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- EB garamond-fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+
+    <!-- Poopins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+    <!-- Customize Config -->
+    <script>
+        tailwind.config = {
+          theme: {
+            extend: {
+              colors: {
+                clifford: '#da373d',
+                'bcolor':'#B68C5A',
+                'newColor' : '#1699fa',
+              }
+            }
+          }
+        }
+      </script>
+
+    <style>
+        .garamond
+        {
+            font-family: "EB Garamond", serif;
+            font-optical-sizing: auto;
+            font-style: normal;
+            color: #1699fa;
+        }
+        .poppins
+        {
+            font-family: "Poppins", sans-serif;
+            font-style: normal;
+        }
+        /* Background Image Opacity */
+        .background-image
+        {
+          position: relative;
+        }
+        .background-image::before
+        {
+          content: '';
+          position: absolute;
+          background-image: url(images/multi-color-fabric-texture-samples_1373-434.jpg);
+          background-position: center;
+          background-repeat: no-repeat;
+          background-size: cover;
+          height: 100%;
+          width: 100%;
+          filter: brightness(.75);
+          z-index: -1;
+        }
+       
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="md:container md:mx-auto">
+        <!-- Navbar -->
+        <nav class="poppins mt-12">
+            <div class="navbar bg-base-100">
+                <div class="navbar-start">
+                  <div class="dropdown">
+                    <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+                      <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" /></svg>
+                    </div>
+                    <ul tabindex="0" class="menu menu-sm dropdown-content mt-3 z-[1] p-2 shadow bg-base-100 rounded-box w-52">
+                      <li><a>Home</a></li>
+                      <li>
+                        <a>Services</a>
+                        <ul class="p-2">
+                          <li><a>Submenu 1</a></li>
+                          <li><a>Submenu 2</a></li>
+                        </ul>
+                      </li>
+                      <li>
+                        <a>Blog</a>
+                        <ul class="p-2">
+                          <li><a>Submenu 1</a></li>
+                          <li><a>Submenu 2</a></li>
+                        </ul>
+                      </li>
+                      <li>
+                        <a>Contact Us</a>
+                        <ul class="p-2">
+                          <li><a>Submenu 1</a></li>
+                          <li><a>Submenu 2</a></li>
+                        </ul>
+                      </li>
+                    </ul>
+                  </div>
+                  <a class="btn btn-ghost text-xl"><img src="images/infologo.jpeg" alt="logo" class=></a>
+                </div>
+                <div class="navbar-center hidden lg:flex">
+                  <ul class="menu menu-horizontal px-1">
+                    <li><a>Home</a></li>
+                    <li>
+                      <details>
+                        <summary>Services</summary>
+                        <ul class="p-2">
+                          <li><a>Submenu 1</a></li>
+                          <li><a>Submenu 2</a></li>
+                        </ul>
+                      </details>
+                    </li>
+                    <li>
+                    </li>
+                    <li>
+                      <details>
+                        <summary>Blog</summary>
+                        <ul class="p-2">
+                          <li><a>Submenu 1</a></li>
+                          <li><a>Submenu 2</a></li>
+                        </ul>
+                      </details>
+                    </li>
+                    <li>
+                      <details>
+                        <summary>Contact Us</summary>
+                        <ul class="p-2">
+                          <li><a>Submenu 1</a></li>
+                          <li><a>Submenu 2</a></li>
+                        </ul>
+                      </details>
+                    </li>
+         
+                  </ul>
+                </div>
+              </div>
+        </nav>
+        <!-- Banner -->
+        <section>
+        <div class="grid justify-center">
+          <h1 class="garamond text-center lg:text-7xl text-3xl font-extrabold pt-28">Weaving Tradition Into Timeless Style<br>Where Quality Meets Craftsmanship</h1>
+          <p class="poppins text-newColor text-center  pt-6">Discover premium textiles crafted with care. From soft cotton to elegant silk, our fabrics combine tradition and innovation, offering comfort, durability, and style for fashion, interiors, and everyday living.</p>
+          <div class="flex justify-center mt-8 gap-6 poppins">
+            <input type="text" placeholder="Search your Products" class="input input-bordered w-full max-w-xs"/>
+            <button class="btn bg-newColor border-newColor text-white ">Search</button>
+          </div> 
+        </div>
+        </section>
+    </header>
+    <!-- Main-->
+    <main class="md:container md:mx-auto">
+      <!-- Legal practice Area -->
+      <section class="text-center space-y-[24px] grid justify-center">
+        <h1 class="mt-[120px] garamond font-extrabold lg:text-4xl">Fabric Types</h1>
+        <p class="lg:w-[714px] poppins">At our textile collection, we bring you six of the most popular and in-demand fabrics that power the global fashion and lifestyle industry. Each fabric has its own unique qualities and applications, making it ideal for different purposes.</p>
+      </section>
+      <!-- Legal practice list -->
+      <section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 mt-[64px] gap-8">
+        <div class="card lg:w-96 rounded-none hover:bg-gradient-to-r from-[#F3F3F3] to-[#F3F3F3] ">
+          <figure class="">
+            <img src="images/colorful-knitted-fabric-art-background_58702-1818.jpg" alt="business" class="rounded-xl mb-[34px] " />
+          </figure>
+          <div class=" grid justify-center text-center grow-0">
+            <h2 class="garamond font-extrabold text-[32px]">Cotton</h2>
+            <p class="w-[258px] poppins">Soft, breathable, and versatile. Used in casual wear, formal shirts, bedsheets, and everyday essentials. It’s one of the most demanded fabrics worldwide</p>
+            <div>
+              
+            </div>
+          </div>
+        </div>
+        <div class="card lg:w-96 rounded-none hover:bg-gradient-to-r from-[#F3F3F3] to-[#F3F3F3] ">
+          <figure class="">
+            <img src="images/silk.jpg" alt="business" class="rounded-xl mb-[34px]" />
+          </figure>
+          <div class=" grid justify-center text-center grow-0">
+            <h2 class="garamond font-extrabold text-[32px]">Silk</h2>
+            <p class="w-[258px] poppins">Luxurious and smooth with a natural sheen. Commonly used in high-end fashion, sarees, dresses, ties, and upholstery. It’s a premium choice for elegance</p>
+            <div>
+              
+            </div>
+          </div>
+        </div>
+        <div class="card lg:w-96 rounded-none hover:bg-gradient-to-r from-[#F3F3F3] to-[#F3F3F3]">
+          <figure class="">
+            <img src="images/wool2.jpg" alt="business" class="rounded-xl mb-[34px]" />
+          </figure>
+          <div class=" grid justify-center text-center grow-0">
+            <h2 class="garamond font-extrabold text-[32px]">Wool</h2>
+            <p class="w-[258px] poppins">Warm and durable, perfect for winter clothing like suits, coats, and sweaters. Merino and cashmere are especially popular in the luxury market</p>
+            <div>
+              
+            </div>
+          </div>
+        </div>
+        <div class="card lg:w-96 rounded-none hover:bg-gradient-to-r from-[#F3F3F3] to-[#F3F3F3]">
+          <figure class="">
+            <img src="images/linen.jpg" alt="business" class="rounded-xl mb-[34px]" />
+          </figure>
+          <div class=" grid justify-center text-center grow-0">
+            <h2 class="garamond font-extrabold text-[32px]">Linen</h2>
+            <p class="w-[258px] poppins">Lightweight, breathable, and eco-friendly. Popular in summer wear, shirts, trousers, and home textiles like curtains and tablecloths</p>
+            <div>
+              
+            </div>
+          </div>
+        </div>
+        <div class="card lg:w-96 rounded-none hover:bg-gradient-to-r from-[#F3F3F3] to-[#F3F3F3]">
+          <figure class="">
+            <img src="images/green-fabric_1122-610.jpg" alt="business" class="rounded-xl mb-[34px]" />
+          </figure>
+          <div class=" grid justify-center text-center grow-0">
+            <h2 class="garamond font-extrabold text-[32px]">Polyester</h2>
+            <p class="w-[258px] poppins">Lightweight, breathable, and eco-friendly. Popular in summer wear, shirts, trousers, and home textiles like curtains and tablecloths.</p>
+            <div>
+              
+            </div>
+          </div>
+        </div>
+        <div class="card lg:w-96 rounded-none hover:bg-gradient-to-r from-[#F3F3F3] to-[#F3F3F3]">
+          <figure class="">
+            <img src="images/denim.jpg" alt="business" class="rounded-xl mb-[34px]" />
+          </figure>
+          <div class=" grid justify-center text-center grow-0">
+            <h2 class="garamond font-extrabold text-[32px]">Denim</h2>
+            <p class="w-[258px] poppins">A sturdy cotton twill fabric, mostly used for jeans, jackets, and casual wear. It remains one of the most profitable fabrics in global fashion.</p>
+            <div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- what our client say -->
+      <section class="grid justify-center text-center mt-[120px] space-y-[24px]">
+        <h2 class="garamond text-[30px] lg:text-[40px] font-extrabold">What Our Client Say</h2>
+        <p class="w- lg:w-[714px] poppins">We are proud to serve a diverse range of clients who trust us for quality, reliability, and innovation in textiles. Over the years, our fabrics have supported fashion brands, retailers, designers, and manufacturers worldwide. Each partnership reflects our commitment to delivering excellence and building long-term relationships. From small businesses to leading industry names, our clients inspire us to continue weaving success togethe.</p>
+      </section>
+      <!-- Client Card -->
+      <section class="mt-[64px]">
+        <div class="carousel w-full">
+          <div id="slide1" class="background-image carousel-item relative w-full h-[500px]">
+            <div class="flex text-center flex-col items-center justify-center w-full">
+              <div><img src="images/user-1.png" alt="" class="w-[70px]"></div>
+              <h3 class="text-white font-extrabold garamond mt-[24px]">Rafiq Ahmed</h3>
+              <p class="poppins text-white">Retail Business Owner</p>
+              <p class="poppins lg:w-[900px] lg:mt-[32px] mt-[100px]  text-white">We’ve sourced fabrics from many suppliers, but their attention to detail and consistent quality sets them apart. Our customers love the products!"</p>
+            </div>
+            <div class="absolute flex justify-between transform -translate-y-1/2 left-5 right-5 top-1/2">
+              <a href="#slide4" class="btn btn-circle">❮</a> 
+              <a href="#slide2" class="btn btn-circle">❯</a>
+            </div>
+          </div> 
+          <div id="slide2" class="background-image carousel-item relative w-full">
+            <div class="flex text-center flex-col items-center justify-center w-full">
+              <div><img src="images/user-2.png" alt="" class="w-[70px]"></div>
+              <h3 class="text-white font-extrabold garamond mt-[24px]">Ayesha Rahman</h3>
+              <p class="poppins text-white">Fashion Designer</p>
+              <p class="poppins lg:w-[900px] lg:mt-[32px] mt-[100px] text-white">Working with this textile company has been a game-changer for our fashion line. Their fabrics are high-quality, durable, and always delivered on time. Highly recommended!</p>
+            </div>
+            <div class="absolute flex justify-between transform -translate-y-1/2 left-5 right-5 top-1/2">
+              <a href="#slide1" class="btn btn-circle">❮</a> 
+              <a href="#slide3" class="btn btn-circle">❯</a>
+            </div>
+          </div> 
+          <div id="slide3" class="background-image carousel-item relative w-full">
+            <div class="flex text-center flex-col items-center justify-center w-full">
+              <div><img src="images/user-3.png" alt="" class="w-[70px]"></div>
+              <h3 class="text-white font-extrabold garamond mt-[24px]">Samira Khan</h3>
+              <p class="poppins text-white">Apparel Brand Manager</p>
+              <p class="poppins lg:w-[900px] lg:mt-[32px] mt-[100px] text-white">Exceptional service and premium fabrics. They understood our requirements perfectly and helped us create stunning designs for our seasonal collection</p>
+            </div>
+            <div class="absolute flex justify-between transform -translate-y-1/2 left-5 right-5 top-1/2">
+              <a href="#slide2" class="btn btn-circle">❮</a> 
+              <a href="#slide1" class="btn btn-circle">❯</a>
+            </div>
+          </div> 
+        </div>
+      </section>
+      <!-- FAQ -->
+      <section class="grid text-center justify-center mt-[120px] space-y-[24px]">
+        <h2 class="garamond text-3xl lg:text-4xl font-extrabold">Frequently Asked Any Questions</h2>
+        <p class="poppins lg:w-[714px]">Have questions? We’ve got answers! Our FAQ section is designed to help you understand our fabrics, services, and policies. Whether it’s about product types, customization, shipping, or care instructions, you’ll find everything you need to make informed choices and enjoy a seamless experience with us</p>
+      </section>
+      <!-- FAQ accordian -->
+      <section class="grid lg:grid-cols-2 items-center mt-[64px]">
+        <div class="space-y-[30px]">
+          <div class="collapse collapse-plus bg-base-200">
+            <input type="radio" name="my-accordion-3" checked="checked" /> 
+            <div class="collapse-title garamond text-xl font-extrabold">
+              1. What types of fabrics do you offer?
+            </div>
+            <div class="collapse-content poppins"> 
+              <p>We provide a wide range of fabrics including cotton, silk, wool, linen, polyester, and denim. Each fabric is carefully selected for quality, durability, and style.</p>
+            </div>
+          </div>
+          <div class="collapse collapse-plus bg-base-200">
+            <input type="radio" name="my-accordion-3" /> 
+            <div class="collapse-title garamond text-xl font-extrabold">
+              2. Can I order custom fabrics or designs?
+            </div>
+            <div class="collapse-content poppins"> 
+              <p>Yes! We offer customization services to meet your specific needs, including fabric type, patterns, colors, and measurements. Contact us to discuss your requirements.</p>
+            </div>
+          </div>
+          <div class="collapse collapse-plus bg-base-200">
+            <input type="radio" name="my-accordion-3" /> 
+            <div class="collapse-title garamond text-xl font-extrabold">
+              3. Do you ship internationally?
+            </div>
+            <div class="collapse-content poppins"> 
+              <p>Absolutely. We provide worldwide shipping, ensuring that our high-quality textiles reach customers and businesses across the globe safely and on time</p>
+            </div>
+          </div>
+          <div class="collapse collapse-plus bg-base-200">
+            <input type="radio" name="my-accordion-3" /> 
+            <div class="collapse-title garamond text-xl font-extrabold">
+              4. How do I care for my fabrics?
+            </div>
+            <div class="collapse-content poppins"> 
+              <p>Care instructions vary by fabric. Generally, cotton and linen can be machine-washed, silk and wool require gentle handling, and polyester is low-maintenance. Detailed care tips are provided with every purchase.Care instructions vary by fabric. Generally, cotton and linen can be machine-washed, silk and wool require gentle handling, and polyester is low-maintenance. Detailed care tips are provided with every purchase.</p>
+            </div>
+          </div>
+        </div>
+        <div>
+          <img src="images/faq2.jpg" alt="faq">
+        </div>
+      </section>
+      <!-- Contact us -->
+      <section class="grid text-center justify-center mt-[120px]">
+        <h2 class="garamond font-extrabold text-4xl">Contact With Us</h2>
+        <p class="lg:w-[714px] poppins mt-[24px]">There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour.</p>
+      </section>
+      <!-- Contact cards and message box -->
+      <section class="mt-[64px] grid lg:grid-cols-2 justify-items-center">
+        <!-- Contact cards -->
+        <div class="grid grid-cols-2 bg-[#F3F3F3] lg:w-[570px] pt-[65px] pb-[65px]">
+        <div class="grid justify-items-center text-center">
+          <div><img src="images/location.png" alt=""></div>
+          <h3 class="garamond font-extrabold text-[24px]">Adress</h3>
+          <p class="poppins"> 97, East Tejturi Bazar, Tejgaon, Dhaka, 1215, Bangladesh.</p>
+        </div>
+        <div class="grid justify-items-center text-center">
+          <div><img src="images/call.png" alt="call"></div>
+          <h3 class="garamond font-extrabold text-[24px]">Call Us</h3>
+          <p class="poppins">+88 01750 00 00 00<br>
+            +88 01750 00 00 00</p>
+        </div>
+        <div class="grid justify-items-center text-center mt-[65px]">
+          <div><img src="images/email.png" alt="email"></div>
+          <h3 class="garamond font-extrabold text-[24px]">Email Us</h3>
+          <p class="poppins">sales@innofabrix.com</p>
+        </div>
+        <div class="grid justify-items-center text-center mt-[65px]">
+          <div><img src="images/time.png" alt="time"></div>
+          <h3 class="garamond font-extrabold text-[24px]">Wrking Hours</h3>
+          <p class="poppins">Mon-Fri: 9AM to 5PM<br>
+            Sunday: 9AM to 1 PM</p>
+        </div>
+      </div>
+      <!-- Message Box -->
+      <div class="poppins grid mt-[10px]">
+        <input type="text" placeholder="Your Name" class="input input-bordered input-sm w-full max-w-xs" />
+        <input type="text" placeholder="Your Email" class="input input-bordered input-sm w-full max-w-xs mt-[2px]" />
+        <input type="text" placeholder="Subject" class="input input-bordered input-sm w-full max-w-xs mt-[2px]" />
+        <input type="text" placeholder="Your Message" class="input input-bordered input-lg w-full max-w-xs mt-[2px]" />
+        <button class="btn lg:btn-wide bg-newColor poppins text-white mt-[2px]">Send Message</button>
+      </div>
+    </section>
+    </main>
+    <!-- Footer -->
+      <footer class="footer lg:p-10 bg-black text-base-content mt-[120px]">
+        <nav>
+          <img src="images/infologo.jpeg" alt="white logo">
+          <p class="poppins text-white w-[259px]">INTERLACING INNOVATION INTO EVERY THREAD </p>
+        </nav> 
+        <nav>
+          <h6 class="garamond font-extrabold text-white text-2xl"> Useful Link</h6> 
+          <a class="link link-hover text-white">Home</a>
+          <a class="link link-hover text-white">About us</a>
+          <a class="link link-hover text-white">Blog</a>
+          <a class="link link-hover text-white">Contact Us</a>
+        </nav> 
+        <nav>
+          <h6 class="garamond font-extrabold text-white text-2xl">Contact Now</h6> 
+          <p class="poppins text-white">97, East Tejturi Bazar, Tejgaon, Dhaka, 1215, Bangladesh.</p>
+          <p class="poppins text-white">+88 01750 000 000 <br>
+            +88 01750 000 000</p>
+          <p class="poppins text-white">sales@innofabrix.com</p>
+        </nav> 
+        <form>
+          <h6 class="garamond font-extrabold text-white text-2xl">Subscribe</h6> 
+          <fieldset class="form-control w-80">
+            <label class="label">
+              <span class="label-text poppins w-[217px] text-white">Subscribe for our latest & Articles. We Won’t Give You Spam Mails</span>
+            </label> 
+            <div class="join">
+              <input type="text" placeholder="Email Adress" class="input input-bordered join-item" /> 
+              <button class="btn bg-newColor join-item border-bcolor text-white">Subscribe</button>
+            </div>
+          </fieldset>
+        </form>
+      </footer>
+</body>
+</html>
